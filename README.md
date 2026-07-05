@@ -1,2 +1,2 @@
 # UT-P5
-# Modelo IA usamdo Qwen
+# Modelo IA usando Qwen
